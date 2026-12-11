@@ -300,6 +300,12 @@ PRODUCT_PACKAGES += \
     android.hardware.sensors@1.0-service
 
 # Setup dalvik vm configs
+# The concurrent copying GC reserves twice dalvik.vm.heapsize of address space
+# in every Java process. With 512m that is 1 GB, which leaves the 32-bit
+# system_server too little room once Google apps are installed: large binder
+# replies then fail to allocate and system_server crashes.
+PRODUCT_VENDOR_PROPERTIES += \
+    dalvik.vm.heapsize=256m
 $(call inherit-product, frameworks/native/build/phone-xhdpi-4096-dalvik-heap.mk)
 
 # Update
