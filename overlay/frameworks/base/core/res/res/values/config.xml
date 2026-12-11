@@ -424,4 +424,11 @@
     -->
     <integer name="config_lockSoundVolumeDb">-18</integer>
 
+    <!-- Ring and notifications use the media speaker curve on this tablet
+         (configs/audio/audio_policy_volumes.xml). AOSP's default of step 5 of 7
+         is then about -12 dB, some 20 dB louder than media at its default
+         step 5 of 15. Step 3 of 7 is about -27 dB. -->
+    <integer name="config_audio_notif_vol_default">3</integer>
+    <integer name="config_audio_ring_vol_default">3</integer>
+
 </resources>
