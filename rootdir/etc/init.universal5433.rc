@@ -124,6 +124,11 @@ on boot
     # Reduce reserved lowmem from ~48MB to ~12MB
     write /proc/sys/vm/lowmem_reserve_ratio "128 128"
 
+    # Traffic stats come from xt_qtaguid without BPF: system_server (net_bw_stats) reads
+    # every UID's counters and (net_bw_acct) moves UIDs between the counter sets
+    chown root net_bw_stats /proc/net/xt_qtaguid/stats
+    chown root net_bw_acct /proc/net/xt_qtaguid/ctrl
+
     # Permissions for bluetooth
     setprop ro.bt.bdaddr_path "/efs/bluetooth/bt_addr"
     chown bluetooth bluetooth ro.bt.bdaddr_path
