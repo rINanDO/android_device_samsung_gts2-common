@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- The BCM4358 supports the 5 GHz band -->
+    <bool translatable="false" name="config_wifi5ghzSupport">true</bool>
+
+    <!-- Wi-Fi TCP buffer sizes: rmem_min,rmem_def,rmem_max,wmem_min,wmem_def,wmem_max -->
+    <string name="config_wifi_tcp_buffers" translatable="false">524288,1048576,4525824,524288,1048576,4525824</string>
+
+    <!-- The driver supports batched scans -->
+    <bool translatable="false" name="config_wifi_batched_scan_supported">true</bool>
+
+    <!-- PNO: the driver offers cfg80211 scheduled scans, so Wi-Fi can find
+         known networks while the screen is off -->
+    <bool translatable="false" name="config_wifi_background_scan_support">true</bool>
+
+    <!-- Don't upgrade WPA2 networks to WPA3 automatically -->
+    <bool translatable="false" name="config_wifiSaeUpgradeEnabled">false</bool>
+</resources>

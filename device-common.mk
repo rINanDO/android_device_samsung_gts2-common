@@ -348,6 +348,7 @@ PRODUCT_PACKAGES += \
     macloader \
     wificond \
     wifiloader \
+    WifiOverlay \
     wpa_supplicant \
     wpa_supplicant.conf
 
